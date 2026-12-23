@@ -1,12 +1,143 @@
-# Rajendra Suthar: portfolio
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rajendra Suthar | Executive Researcher and Talent Intelligence</title>
+<meta name="description" content="Executive research, talent mapping and market intelligence. 9+ years, from emerging roles to C-suite mandates.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fa;--card:#fff;--ink:#132238;--mute:#52627a;--line:#c5d0df;--blue:#2448d8;--on:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1a2c;--card:#17253d;--ink:#e8eef8;--mute:#a7b6cd;--line:#33466a;--blue:#8da6ff;--on:#0f1a2c;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,8vw,5rem);letter-spacing:-.02em}
+h2{font-size:2rem;margin-bottom:1.5rem}
+h3{font-size:1.25rem}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap;padding-block:1.2rem}
+nav a{color:var(--ink);text-decoration:none}
+section{padding-block:3.5rem;border-top:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1fr 13rem;gap:2.5rem;align-items:center;border:0}
+.hero img{width:100%;border-radius:50% 50% .5rem .5rem;border:2px solid var(--blue)}
+.lead{font-size:1.3rem;color:var(--mute);margin:1rem 0 1.5rem;max-width:36rem}
+.btn{display:inline-block;background:var(--blue);color:var(--on);padding:.7rem 1.3rem;border-radius:.4rem;text-decoration:none;font-weight:600;margin:0 .7rem .5rem 0}
+.alt{background:none;color:var(--blue);border:2px solid var(--blue)}
+/* org chart */
+.root{width:max-content;max-width:100%;margin:auto;background:var(--ink);color:var(--bg);padding:.7rem 1.4rem;border-radius:.4rem;font-weight:600}
+.stem{width:2px;height:1.5rem;background:var(--line);margin:auto}
+.tree{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;border-top:2px solid var(--line);padding-top:1rem}
+.tree button{font:600 1rem "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.4rem;padding:.8rem;cursor:pointer}
+.tree button[aria-pressed=true]{border-color:var(--blue);background:var(--blue);color:var(--on)}
+#detail{background:var(--card);border-left:4px solid var(--blue);padding:1.2rem 1.5rem;margin-top:1rem;min-height:7rem}
+.job{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;margin-bottom:2.5rem}
+.job p.when,.muted{color:var(--mute)}
+ul{padding-left:1.1rem;margin-top:.7rem}
+li{margin-bottom:.35rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+footer{padding:2rem 0;color:var(--mute)}
+@media(max-width:40rem){.hero,.job{grid-template-columns:1fr;gap:1rem}.hero img{max-width:10rem;order:-1}.tree{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
 
-Static site. No build step.
+<header><section class="hero">
+<div>
+<h1>Rajendra Suthar</h1>
+<p class="lead">Executive researcher and talent intelligence professional. I map markets, organisations and leaders, from emerging roles to C-suite mandates across global markets.</p>
+<p class="muted" style="margin-bottom:1.5rem">9+ years in research. Based in Udaipur, India.</p>
+<a class="btn" href="mailto:rajendrasutharudr@gmail.com">Email me</a>
+<a class="btn alt" href="https://www.linkedin.com/in/rajendrasuthar-5208532a9" target="_blank" rel="noopener">View LinkedIn</a>
+</div>
+<img src="photo.jpg" alt="Portrait of Rajendra Suthar">
+</section></header>
 
-## Publish with GitHub Pages
-1. Create a **public** repository named `<your-username>.github.io` (or any name, such as `portfolio`).
-2. Click **Add file > Upload files**, add `index.html`, `photo.jpg` and `README.md`, then **Commit changes**.
-3. Go to **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then **Save**.
-4. Wait a few minutes. The site is at `https://<your-username>.github.io/` (or `https://<your-username>.github.io/portfolio/`).
+<main>
+<section id="expertise">
+<h2>Expertise</h2>
+<div class="root">Research and intelligence</div><div class="stem"></div>
+<div class="tree">
+<button aria-pressed="true" data-k="0">Talent mapping</button>
+<button aria-pressed="false" data-k="1">Market intelligence</button>
+<button aria-pressed="false" data-k="2">Financial research</button>
+<button aria-pressed="false" data-k="3">Team and clients</button>
+</div>
+<div id="detail" aria-live="polite">Organisational and market mapping from entry level to C-suite, competitor org-chart reconstruction, deep-web sourcing, succession planning support and diversity sourcing.</div>
+</section>
 
-## Edit
-Change text in `index.html`. Replace `photo.jpg` (same name) to change the photo.
+<section id="experience">
+<h2>Experience</h2>
+<div class="job">
+<p class="when">Sep 2019 to present</p>
+<div><h3>Senior Research Associate, AM Research Services</h3>
+<ul>
+<li>Consult with hiring managers and talent acquisition leads to define search strategies for business-critical roles.</li>
+<li>Run talent mapping from entry-level to C-suite mandates.</li>
+<li>Reconstruct competitor org charts and build candidate pools for niche executive assignments.</li>
+<li>Led client discovery and status calls to align deliverables and timelines.</li>
+<li>Managed daily workforce distribution and resource scheduling.</li>
+<li>Tracked executive moves, leader commentary and company news to spot market shifts.</li>
+<li>Produced competitive analysis, product benchmarking, market forecasts and pipeline reports.</li>
+</ul></div>
+</div>
+<div class="job">
+<p class="when">Dec 2015 to Dec 2018</p>
+<div><h3>Research Associate, Arcgate Technologies LLP</h3>
+<p>Delivered business analysis and research tasks at an outsourcing firm serving US clients.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills and tools</h2>
+<div class="cols">
+<div><h3>Data and analytics</h3><p>SQL (Select, Join, Group By), Power BI, Tableau, Advanced Excel (XLOOKUP, INDEX/MATCH, pivot tables, data validation)</p></div>
+<div><h3>Sourcing and intelligence</h3><p>LinkedIn Recruiter, Sales Navigator, Apollo.io, RocketReach, Boolean search</p></div>
+<div><h3>Systems and workflow</h3><p>Recruiterflow (ATS/CRM), Microsoft 365, Replit, GenAI app prototyping, project management</p></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education and certifications</h2>
+<div class="cols">
+<div><h3>Degrees</h3><ul>
+<li>Online MBA, Finance, Manipal University Jaipur (Aug 2024 to Oct 2026)</li>
+<li>BBA, Economics, Mohanlal Sukhadia University, Udaipur (2011 to 2014)</li></ul>
+<h3 style="margin-top:1.5rem">Languages</h3><p>English and Hindi (read, write, speak)</p></div>
+<div><h3>Coursera certificates</h3><ul>
+<li>Research Methodologies, Queen Mary University of London (2026)</li>
+<li>Finance of Mergers and Acquisitions: Valuation and Pricing, University of Illinois (2026)</li>
+<li>Sales and CRM Overview, Salesforce (2024)</li>
+<li>Foundations of Project Management, Google (2024)</li>
+<li>Introduction to Business Analytics, Tableau Learning Partner (2024)</li>
+<li>Preparing Data for Analysis with Microsoft Excel, Microsoft (2024)</li></ul></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>For research, talent intelligence or sourcing roles, write to <a href="mailto:rajendrasutharudr@gmail.com">rajendrasutharudr@gmail.com</a>.</p>
+</section>
+</main>
+<footer>© 2026 Rajendra Suthar</footer>
+</div>
+<script>
+const info=[
+"Organisational and market mapping from entry level to C-suite, competitor org-chart reconstruction, deep-web sourcing, succession planning support and diversity sourcing.",
+"Competitive analysis, secondary research, product benchmarking, market forecasts and sector insight across technology, healthcare and legal.",
+"Cash flow analysis, turnaround and restructuring, business transformation, economic damage and valuation, and financial modelling.",
+"Daily client communication through email updates and status calls, plus training and mentoring new research associates on methods and quality control."];
+const buttons=document.querySelectorAll(".tree button");
+buttons.forEach(b=>b.onclick=()=>{
+  buttons.forEach(x=>x.setAttribute("aria-pressed",x===b));
+  document.getElementById("detail").textContent=info[b.dataset.k];
+});
+</script>
+</body>
+</html>
